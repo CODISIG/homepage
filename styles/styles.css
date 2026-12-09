@@ -1,5 +1,5 @@
 
-.body {
+body {
     background: linear-gradient(135deg, #b7b7b7 0%, #ccced1 100%);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     min-height: 100vh;
@@ -51,6 +51,7 @@
     padding: 1%;
 }
 .action-card {
+    box-sizing: border-box;
     background: white;
     border-radius: 15px;
     box-shadow: 0 5px 15px rgba(0,0,0,0.10);
@@ -89,6 +90,7 @@
     min-height:auto;
 }
 .action-btn{
+    box-sizing: border-box;
     background: linear-gradient(135deg, rgb(105,27,79) 0%, rgb(169,49,81) 50%, rgb(105,27,79) 100%);
     border: none;
     border-radius: 25px;
@@ -126,4 +128,59 @@
     margin-bottom:auto;
     font-family:'Arial Narrow Bold';
     font-size: 100%;
+}
+
+@media (max-width: 768px) {
+    .dashboard-container {
+        max-width: 100%;
+        padding: 2%;
+    }
+
+    .action-card {
+        width: 48%;
+        padding: 1.5%;
+    }
+
+    .action-btn {
+        white-space: normal;
+    }
+}
+
+@media (max-width: 576px) {
+    .header {
+        width: 100%;
+        border-radius: 0;
+    }
+
+    .header-h1 {
+        padding: 0 3%;
+    }
+
+    .actions-container {
+        flex-direction: column;
+        gap: 0;
+        padding: 0;
+    }
+
+    .action-card {
+        width: 100%;
+        padding: 1rem;
+    }
+
+    .action-title {
+        font-size: 1.1rem;
+    }
+
+    .action-description {
+        font-size: 0.95rem;
+    }
+
+    .action-btn {
+        width: 100%;
+    }
+
+    .info-card {
+        margin-right: 0;
+        margin-left: 0;
+    }
 }
