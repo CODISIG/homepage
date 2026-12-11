@@ -1,9 +1,16 @@
+/*-----------------------------------*/
+/* Estilos de CSS*/
+/*-----------------------------------*/
 
+
+/* Estilos globales */
 body {
     background: #fff;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     min-height: 100vh;
 }
+
+/* Encabezado principal */
 .header {
     justify-content:center;
     margin: auto;
@@ -14,7 +21,7 @@ body {
     width: 98%;
 }
 
-/* GENERADO CON CHATGPT */
+/* Título del encabezado */
 .header-h1 {
     margin: auto;
     margin-top:auto;
@@ -26,6 +33,7 @@ body {
     padding: 0%;
 }
 
+/* Contenedor de logos */
 .logos-header {
     display:flex;
     justify-content: center;
@@ -36,12 +44,16 @@ body {
     margin-bottom: auto;
     
 }
+
+/* Contenedor principal del dashboard */
 .dashboard-container {
     max-width: 98%;
     margin: auto;
     padding:1%;
     background-image: url(./Images/back.png);
 }
+
+/* Contenedor de las tarjetas de acciones */
 .actions-container {
     display: flex;
     gap: 3%;
